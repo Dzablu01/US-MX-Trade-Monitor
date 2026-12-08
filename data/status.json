@@ -1,13 +1,13 @@
 {
- "run_at": "2026-12-07T22:19:49+00:00",
+ "run_at": "2026-12-08T14:31:50+00:00",
  "sources": {
   "census": {
    "ok": true,
-   "note": "latest 2026-09; The U.S. deficit with Mexico widened by $10.8 bn from September 2025. Imports from Mexico changed +17.7 bn (+39.6%) and U.S. exports +6.9 bn (+25.3%). Main drivers: computers and machinery (-12.6 bn); vehicles and parts (-0.6 bn). Partly offset by mineral fuels (oil, gas, refined) (+1.2 bn)."
+   "note": "latest 2026-10; The U.S. deficit with Mexico widened by $11.4 bn from October 2025. Imports from Mexico changed +18.6 bn (+38.3%) and U.S. exports +7.1 bn (+24.2%). Main drivers: computers and machinery (-14.5 bn); agriculture and food (-0.1 bn). Partly offset by mineral fuels (oil, gas, refined) (+1.5 bn)."
   },
   "banxico": {
    "ok": true,
-   "note": "usdmxn_fix=19.8195 (2026-12-07) [Tipo de cambio                                          Pesos por dólar E.U.A. Tipo de cambio para solventar obligaciones denominadas en moneda extranjera Fecha de determinación (FIX)], policy_rate=6.25 (2026-12-07) [Tasa objetivo], inpc=147.026 (2026-10-01) [IPC Por objeto del gasto                                                         Nacional I n d i c e   G e n e r a l], remittances=6068.6605 (2026-10-01) [Remesas Familiares Total]"
+   "note": "usdmxn_fix=19.8195 (2026-12-07) [Tipo de cambio                                          Pesos por dólar E.U.A. Tipo de cambio para solventar obligaciones denominadas en moneda extranjera Fecha de determinación (FIX)], policy_rate=6.25 (2026-12-08) [Tasa objetivo], inpc=147.026 (2026-10-01) [IPC Por objeto del gasto                                                         Nacional I n d i c e   G e n e r a l], remittances=6068.6605 (2026-10-01) [Remesas Familiares Total]"
   },
   "inegi": {
    "ok": true,

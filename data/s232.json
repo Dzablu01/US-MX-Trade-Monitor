@@ -195,6 +195,13 @@
      "duties_mn": 182.7,
      "share_pct": 1.1,
      "yoy_pct": 16.6
+    },
+    {
+     "period": "2026-10",
+     "imports_bn": 0.693,
+     "duties_mn": 165.8,
+     "share_pct": 1.0,
+     "yoy_pct": 7.1
     }
    ]
   },
@@ -392,6 +399,13 @@
      "duties_mn": 50.6,
      "share_pct": 0.4,
      "yoy_pct": 52.9
+    },
+    {
+     "period": "2026-10",
+     "imports_bn": 0.2,
+     "duties_mn": 38.4,
+     "share_pct": 0.3,
+     "yoy_pct": 24.0
     }
    ]
   },
@@ -589,6 +603,13 @@
      "duties_mn": 808.7,
      "share_pct": 14.5,
      "yoy_pct": 3.6
+    },
+    {
+     "period": "2026-10",
+     "imports_bn": 8.447,
+     "duties_mn": 700.8,
+     "share_pct": 12.6,
+     "yoy_pct": -11.4
     }
    ]
   },
@@ -786,6 +807,13 @@
      "duties_mn": 208.1,
      "share_pct": 2.7,
      "yoy_pct": 52.6
+    },
+    {
+     "period": "2026-10",
+     "imports_bn": 1.486,
+     "duties_mn": 185.5,
+     "share_pct": 2.2,
+     "yoy_pct": 54.8
     }
    ]
   }
