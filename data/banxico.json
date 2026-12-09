@@ -19551,6 +19551,10 @@
     {
      "date": "2026-12-08",
      "value": 6.25
+    },
+    {
+     "date": "2026-12-09",
+     "value": 6.25
     }
    ]
   },
@@ -19938,6 +19942,10 @@
     {
      "date": "2026-10-01",
      "value": 147.026
+    },
+    {
+     "date": "2026-11-01",
+     "value": 148.176
     }
    ]
   },
@@ -20345,7 +20353,7 @@
    "en": "Banxico policy rate",
    "es": "Tasa objetivo de Banxico",
    "unit": "%",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "value": 6.25,
    "prev": 6.25,
    "year_ago": 7.25
@@ -20355,10 +20363,10 @@
    "en": "Consumer prices (INPC index)",
    "es": "INPC (índice general)",
    "unit": "index",
-   "date": "2026-10-01",
-   "value": 147.026,
-   "prev": 146.075,
-   "year_ago": 141.708
+   "date": "2026-11-01",
+   "value": 148.176,
+   "prev": 147.026,
+   "year_ago": 142.645
   },
   "remittances": {
    "title_banxico": "Remesas Familiares Total",
