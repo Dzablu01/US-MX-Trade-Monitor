@@ -7996,6 +7996,10 @@
     {
      "date": "2026-12-09",
      "value": 19.759
+    },
+    {
+     "date": "2026-12-10",
+     "value": 19.8703
     }
    ]
   },
@@ -20351,10 +20355,10 @@
    "en": "USD/MXN (FIX)",
    "es": "Tipo de cambio FIX",
    "unit": "MXN per USD",
-   "date": "2026-12-09",
-   "value": 19.759,
-   "prev": 19.9158,
-   "year_ago": 18.194
+   "date": "2026-12-10",
+   "value": 19.8703,
+   "prev": 19.759,
+   "year_ago": 18.2085
   },
   "policy_rate": {
    "title_banxico": "Tasa objetivo",
