@@ -19615,6 +19615,10 @@
     {
      "date": "2026-12-17",
      "value": 6.25
+    },
+    {
+     "date": "2026-12-18",
+     "value": 6.25
     }
    ]
   },
@@ -20413,7 +20417,7 @@
    "en": "Banxico policy rate",
    "es": "Tasa objetivo de Banxico",
    "unit": "%",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "value": 6.25,
    "prev": 6.25,
    "year_ago": 7.25
